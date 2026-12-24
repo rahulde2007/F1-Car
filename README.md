@@ -18,6 +18,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/rahulde2007/F1-Car?style=social)](https://github.com/rahulde2007/F1-Car)
 
 </div>
+
 ## Preview
 
 <p align="center">
