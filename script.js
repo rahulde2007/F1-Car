@@ -276,6 +276,6 @@ Shery.imageEffect(".gallery-div", {
 window.onload = function () {
   setTimeout(function () {
     document.getElementById("loader-wrapper").style.display = "none";
-    document.querySelector(".").style.display = "block";
+    document.querySelector(".main").style.display = "block";
   }, 3000);
 };
